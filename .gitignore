@@ -1,0 +1,25 @@
+# Datasets
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Models and Pickles (Optional, but usually included if you want it to work out of the box)
+# emotion_model.h5
+# *.pickle
+
+# Image outputs
+*.png
+data_summary.txt
+
+# Environments
+.env
+
+# IDEs
+.vscode/
+.idea/
